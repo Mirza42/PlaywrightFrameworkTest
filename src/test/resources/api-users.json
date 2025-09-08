@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Test User",
+    "username": "testuser",
+    "email": "test.user@example.com",
+    "phone": "1-770-736-8031 x56442",
+    "website": "testuser.com"
+  },
+  {
+    "id": 2,
+    "name": "Automation Tester",
+    "username": "autotester",
+    "email": "automation.tester@example.com",
+    "phone": "1-463-123-4447",
+    "website": "autotester.net"
+  },
+  {
+    "id": 3,
+    "name": "Performance User",
+    "username": "perfuser",
+    "email": "performance@example.com",
+    "phone": "1-555-000-1234",
+    "website": "performance.test"
+  }
+]

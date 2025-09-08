@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Test Post for Automation",
+    "body": "This is a test post created for API automation testing purposes. It contains sample content to validate POST operations.",
+    "userId": 1
+  },
+  {
+    "id": 2,
+    "title": "Updated Test Post",
+    "body": "This is an updated version of the test post to validate PUT operations in API testing.",
+    "userId": 1
+  },
+  {
+    "id": 3,
+    "title": "Performance Testing Post",
+    "body": "This post is designed to test API performance and response times under various conditions.",
+    "userId": 2
+  },
+  {
+    "id": 4,
+    "title": "Validation Test Post",
+    "body": "This post contains various validation scenarios including special characters: @#$%^&*()!",
+    "userId": 3
+  },
+  {
+    "id": 5,
+    "title": "Long Content Post",
+    "body": "This is a very long post content designed to test the API's ability to handle large payloads. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "userId": 1
+  }
+]

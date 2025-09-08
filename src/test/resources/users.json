@@ -1,0 +1,22 @@
+{
+  "standard_user": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "description": "Standard user with full access"
+  },
+  "locked_out_user": {
+    "username": "locked_out_user", 
+    "password": "secret_sauce",
+    "description": "User that is locked out"
+  },
+  "problem_user": {
+    "username": "problem_user",
+    "password": "secret_sauce", 
+    "description": "User with problems"
+  },
+  "performance_glitch_user": {
+    "username": "performance_glitch_user",
+    "password": "secret_sauce",
+    "description": "User with performance issues"
+  }
+}

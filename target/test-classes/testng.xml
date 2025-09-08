@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="SauceDemo Automation Test Suite" verbose="1">
+    
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+    <parameter name="baseUrl" value="https://www.saucedemo.com"/>
+    
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    
+    <!-- Login Tests -->
+    <test name="Authentication Tests" preserve-order="true">
+        <parameter name="testType" value="authentication"/>
+        <classes>
+            <class name="com.enterprise.automation.tests.LoginTests">
+                <methods>
+                    <include name="testValidLogin"/>
+                    <include name="testLockedOutUserLogin"/>
+                    <include name="testInvalidCredentialsLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Product Browsing Tests -->
+    <test name="Product Catalog Tests" preserve-order="true">
+        <parameter name="testType" value="catalog"/>
+        <classes>
+            <class name="com.enterprise.automation.tests.ProductBrowsingTests">
+                <methods>
+                    <include name="testProductsDisplayed"/>
+                    <include name="testProductSorting"/>
+                    <include name="testUserLogout"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Shopping Cart Tests -->
+    <test name="Shopping Cart Tests" preserve-order="true">
+        <parameter name="testType" value="cart"/>
+        <classes>
+            <class name="com.enterprise.automation.tests.ShoppingCartTests">
+                <methods>
+                    <include name="testAddSingleProductToCart"/>
+                    <include name="testAddMultipleProductsToCart"/>
+                    <include name="testRemoveProductFromCart"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Checkout Tests -->
+    <test name="Checkout Process Tests" preserve-order="true">
+        <parameter name="testType" value="checkout"/>
+        <classes>
+            <class name="com.enterprise.automation.tests.CheckoutTests">
+                <methods>
+                    <include name="testCompleteCheckoutProcess"/>
+                    <include name="testCheckoutValidationEmptyFields"/>
+                    <include name="testCancelCheckout"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>

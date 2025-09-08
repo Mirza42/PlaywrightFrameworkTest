@@ -1,0 +1,46 @@
+{
+  "sample_orders": [
+    {
+      "order_id": "ORDER_001",
+      "customer": {
+        "first_name": "John",
+        "last_name": "Doe", 
+        "postal_code": "12345"
+      },
+      "items": [
+        {
+          "product_id": "sauce-labs-backpack",
+          "quantity": 1
+        }
+      ],
+      "totals": {
+        "subtotal": 29.99,
+        "tax": 2.40,
+        "total": 32.39
+      }
+    },
+    {
+      "order_id": "ORDER_002", 
+      "customer": {
+        "first_name": "Jane",
+        "last_name": "Smith",
+        "postal_code": "67890"
+      },
+      "items": [
+        {
+          "product_id": "sauce-labs-bike-light",
+          "quantity": 2
+        },
+        {
+          "product_id": "sauce-labs-bolt-t-shirt", 
+          "quantity": 1
+        }
+      ],
+      "totals": {
+        "subtotal": 35.97,
+        "tax": 2.88,
+        "total": 38.85
+      }
+    }
+  ]
+}

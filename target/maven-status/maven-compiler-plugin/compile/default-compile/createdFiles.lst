@@ -1,0 +1,9 @@
+com\enterprise\automation\config\ConfigurationManager.class
+com\enterprise\automation\utils\ReportManager.class
+com\enterprise\automation\pages\LoginPage.class
+com\enterprise\automation\pages\CheckoutPage.class
+com\enterprise\automation\utils\TestDataProvider.class
+com\enterprise\automation\core\BaseTest.class
+com\enterprise\automation\pages\InventoryPage.class
+com\enterprise\automation\pages\CartPage.class
+com\enterprise\automation\pages\BasePage.class
